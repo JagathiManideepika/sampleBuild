@@ -1,0 +1,10 @@
+{
+  "component-dependencies": {
+    "oj-dynamic": {
+      "version": "18.1.4",
+      "components": {
+        "table": "18.1.4"
+      }
+    }
+  }
+}

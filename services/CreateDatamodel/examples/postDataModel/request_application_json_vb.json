@@ -1,0 +1,16 @@
+<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:v2="http://xmlns.oracle.com/oxp/service/v2">
+    <soapenv:Header/>
+    <soapenv:Body>
+        <v2:createObject>
+            <v2:folderAbsolutePathURL>/Custom/Temp</v2:folderAbsolutePathURL>
+            <v2:objectName>BIP_Datamodel_test1</v2:objectName>
+            <v2:objectType>xdm</v2:objectType>
+            <v2:objectDescription>Temp data model for dynamic query</v2:objectDescription>
+            <v2:objectData>PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4NCjxkYXRhTW9kZWwgeG1sbnM9Imh0dHA6Ly94bWxucy5vcmFjbGUuY29tL294cC94bWxwIg0KIHZlcnNpb249IjIuMCINCiBkZWZhdWx0RGF0YVNvdXJjZVJlZj0iQXBwbGljYXRpb25EQl9GU0NNIj4NCg0KPGRlc2NyaXB0aW9uPg0KICA8cmVwb3J0TmFtZT5EeW5hbWljRE08L3JlcG9ydE5hbWU+DQo8L2Rlc2NyaXB0aW9uPg0KDQo8ZGF0YVNldHM+DQogIDxkYXRhU2V0IG5hbWU9IlExIiB0eXBlPSJzaW1wbGUiPg0KICAgIDxzcWwgZGF0YVNvdXJjZVJlZj0iQXBwbGljYXRpb25EQl9GU0NNIj48IVtDREFUQVtTRUxFQ1QgKiBGUk9NIHBvX2hlYWRlcnNfYWxsXV0+PC9zcWw+DQogIDwvZGF0YVNldD4NCjwvZGF0YVNldHM+DQoNCjxvdXRwdXQgcm9vdE5hbWU9IkRBVEFfRFMiIHVuaXF1ZVJvd05hbWU9ImZhbHNlIj4NCiAgPG5vZGVMaXN0IG5hbWU9IlExIi8+DQo8L291dHB1dD4NCg0KPGV2ZW50VHJpZ2dlcnMvPg0KPHZhbHVlU2V0cy8+DQo8cGFyYW1ldGVycy8+DQo8YnVyc3RpbmcvPg0KDQo8L2RhdGFNb2RlbD4=
+</v2:objectData>
+            <v2:userID>ProcureRite</v2:userID>
+            <v2:password>#%PDSC@1$</v2:password>
+        </v2:createObject>
+    </soapenv:Body>
+</soapenv:Envelope>

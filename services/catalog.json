@@ -1,0 +1,20 @@
+{
+    "backends": {
+        "Soap": {
+            "servers": [
+                {
+                    "url": "https://fa-etao-dev20-saasfademo1.ds-fa.oraclepdemos.com",
+                    "description": "Fa Etao Dev20 Saasfademo1 Ds Fa Oraclepdemos Com",
+                    "x-vb": {
+                        "authentication": {
+                            "authenticated": {
+                                "type": "basic",
+                                "credentials": "vb_5b2f1e2f-3506-429f-b379-f4c5a09b2f14"
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+      }
+}

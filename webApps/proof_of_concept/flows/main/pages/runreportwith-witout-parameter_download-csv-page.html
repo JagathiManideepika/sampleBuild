@@ -1,0 +1,23 @@
+<oj-vb-fragment id="page-header" bridge="[[vbBridge]]" name="page-header">
+  <oj-vb-fragment-param name="title" value="main"></oj-vb-fragment-param>
+  <template slot="actions">
+  </template>
+</oj-vb-fragment>
+<div class="oj-flex">
+  <oj-toolbar chroming="solid" class="oj-flex-item oj-sm-12 oj-md-12">
+    <oj-button label="Create DM" chroming="callToAction" class="oj-button-sm"
+      on-oj-action="[[$listeners.buttonAction]]"></oj-button>
+    <oj-button label="Reset" class="oj-button-sm" chroming="callToAction" on-oj-action="[[$listeners.buttonAction2]]"></oj-button>
+    <oj-input-number label-hint="Po_Header_Id" value="{{ $variables.poHeaderId }}"
+      converter='[[ new $imports.ojConverterNumber.IntlNumberConverter({"useGrouping":false}) ]]'></oj-input-number>
+  </oj-toolbar>
+</div>
+
+<oj-bind-if test="[[ $variables.isLoading ]]">
+  <div class="page-loader">
+    <oj-progress-bar
+      value="-1"
+      style="width: 300px; height: 12px;">
+    </oj-progress-bar>
+  </div>
+</oj-bind-if>

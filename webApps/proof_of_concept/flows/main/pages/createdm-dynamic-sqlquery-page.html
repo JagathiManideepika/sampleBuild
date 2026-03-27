@@ -1,0 +1,23 @@
+<oj-vb-fragment id="page-header" bridge="[[vbBridge]]" name="page-header">
+  <oj-vb-fragment-param name="title" value="main"></oj-vb-fragment-param>
+  <template slot="actions">
+  </template>
+</oj-vb-fragment>
+<div class="oj-flex">
+  <oj-toolbar chroming="solid" class="oj-flex-item oj-sm-12 oj-md-12">
+    <oj-button label="Create DM" chroming="callToAction" class="oj-button-sm"
+      on-oj-action="[[$listeners.buttonAction]]"></oj-button>
+  </oj-toolbar>
+</div>
+<oj-dialog dialog-title="Data Model" id="Datamodel" drag-affordance="title-bar" cancel-behavior="icon"
+  resize-behavior="resizable" style="width: 50vw; height: 55vh;">
+  <div slot="body">
+    <oj-input-text label-hint="Object Name" value="{{ $variables.ObjectName }}"></oj-input-text>
+    <oj-text-area label-hint="SQL Query" value="{{ $variables.SqlQuery }}"></oj-text-area>
+  </div>
+  <div slot="footer">
+    <oj-button chroming="callToAction" class="oj-button-sm" on-oj-action="[[$listeners.buttonAction2]]">Create</oj-button>
+  </div>
+</oj-dialog>
+
+
